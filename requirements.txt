@@ -1,0 +1,29 @@
+# XILLEN AV Bypass - Зависимости
+# Author: @Bengamin_Button
+# Team: @XillenAdapter
+
+# Основные зависимости
+pathlib2>=2.3.7; python_version < "3.4"
+
+# Для работы с сетью (опционально)
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Для шифрования (опционально)
+cryptography>=3.4.8
+pycryptodome>=3.15.0
+
+# Для работы с Windows API (опционально)
+pywin32>=305; sys_platform == "win32"
+wmi>=1.5.1; sys_platform == "win32"
+
+# Для логирования
+colorama>=0.4.5
+termcolor>=1.1.0
+
+# Для работы с файлами
+watchdog>=2.1.9
+
+# Для тестирования
+pytest>=7.0.0
+pytest-cov>=4.0.0
